@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: pink;
+    overflow: hidden;
+    font-family: 'Comic Sans MS', cursive;
+}
+
+.container {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    padding-top: 50px;
+}
+
+h1 {
+    font-size: 3em;
+    color: white;
+    text-shadow: 2px 2px 5px hotpink;
+    font-family: 'Press Start 2P', cursive;
+}
+
+
+.blink {
+    animation: blink-animation 3s infinite;
+}
+
+@keyframes blink-animation {
+    0%, 50%, 100% { opacity: 1; }
+    25%, 75% { opacity: 0; }
+}
+
+.kitty {
+    width: 300px;
+    margin-top: 20px;
+}
+
+/* Corações animados */
+.heart {
+    position: absolute;
+    color: white;
+    font-size: 20px;
+    animation: fall 5s linear infinite;
+}
+
+@keyframes fall {
+    0% { transform: translateY(-10px) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+}
